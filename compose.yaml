@@ -1,0 +1,15 @@
+# compose.yaml
+
+services:
+  api:
+    build: .
+    container_name: iris-container
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_VERSION=1.0
+    volumes:
+      - modelli:/app/modelli
+
+volumes:
+  modelli:

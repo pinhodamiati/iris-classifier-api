@@ -1,0 +1,31 @@
+# .dockerignore
+
+# Ambiente virtual Python
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Controle de versão
+.git/
+.gitignore
+
+# Arquivos de ambiente/segredos
+.env
+
+# Arquivos de sistema/editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Documentação e arquivos do progetto não necessários dentro do container
+README.md
+*.md
+
+# Arquivos de output que não devem "entrar" acidentalmente no contexto de build
+model.joblib

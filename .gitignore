@@ -1,0 +1,23 @@
+# .gitignore
+
+# Ambiente virtual Python
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Segredos / variáveis de ambiente
+.env
+
+# Modelo gerado (é recriado no build do Docker)
+model.joblib
+
+# Arquivos de sistema/editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
